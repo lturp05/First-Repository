@@ -1,0 +1,7 @@
+medium-words
+*.abc
+.venv/
+venv/
+env/
+.env/
+.DS_store       for Mac
